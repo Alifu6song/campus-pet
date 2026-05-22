@@ -81,8 +81,7 @@ button.active {
 .hero h2,
 .panel h2,
 .list-section h2,
-.admin-head h2,
-.docs-section h2 {
+.admin-head h2 {
   margin: 0;
   letter-spacing: 0;
 }
@@ -250,8 +249,7 @@ textarea {
   gap: 0 16px;
 }
 
-.list-section,
-.docs-section {
+.list-section {
   padding: 8px 0;
 }
 
@@ -332,24 +330,6 @@ th {
   color: #22332d;
 }
 
-.doc-list {
-  display: grid;
-  grid-template-columns: repeat(2, minmax(220px, 1fr));
-  gap: 14px;
-  margin-top: 18px;
-}
-
-.doc-list span {
-  display: block;
-  padding: 18px;
-  border: 1px solid var(--line);
-  border-radius: 8px;
-  background: #fff;
-  color: var(--accent-strong);
-  font-weight: 700;
-  line-height: 1.7;
-}
-
 @media (max-width: 900px) {
   .topbar,
   .admin-head {
@@ -360,8 +340,7 @@ th {
   .hero,
   .content-grid,
   .card-grid,
-  .article-grid,
-  .doc-list {
+  .article-grid {
     grid-template-columns: 1fr;
   }
 

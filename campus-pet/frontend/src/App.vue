@@ -118,7 +118,6 @@ function switchRole(role) {
         <button :class="{ active: activeView === 'home' }" @click="activeView = 'home'">首页</button>
         <button :class="{ active: activeView === 'student' }" @click="activeView = 'student'">学生端</button>
         <button :class="{ active: activeView === 'admin' }" @click="activeView = 'admin'">管理端</button>
-        <button :class="{ active: activeView === 'docs' }" @click="activeView = 'docs'">项目文档</button>
       </nav>
     </header>
 
@@ -327,17 +326,6 @@ function switchRole(role) {
         </section>
       </section>
 
-      <section v-if="activeView === 'docs'" class="docs-section">
-        <h2>结项文档包</h2>
-        <p>已在仓库中生成需求、开发、测试、结项展示和未来拓展文档，可直接用于后续修改成 Word/PDF。</p>
-        <div class="doc-list">
-          <span>docs/01-requirements.md<br />项目需求规格说明书</span>
-          <span>docs/02-development.md<br />系统设计与开发文档</span>
-          <span>docs/03-testing.md<br />测试文档</span>
-          <span>docs/04-final-presentation.md<br />结项展示说明</span>
-          <span>docs/05-roadmap.md<br />未来拓展方案</span>
-        </div>
-      </section>
     </main>
   </div>
 </template>
